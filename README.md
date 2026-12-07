@@ -98,7 +98,7 @@ software and version, and how `Rank` was assigned.)*
 
 ## Citation
 
-*(Add the manuscript reference once available.)*
+
 
 ## Licence
 
